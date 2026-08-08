@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Webriva — Start Your Web Project</title>
+  <meta name="description" content="Get in touch with Webriva to start your web design or development project. Based in Jordan, working with small businesses and local brands." />
+  <meta name="author" content="Webriva" />
+  <meta name="theme-color" content="#fbfaff" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact Webriva — Start Your Web Project" />
+  <meta property="og:description" content="Tell us about your business and what you need. We'll help you find the right website approach." />
+  <meta property="og:url" content="https://webriva.com/contact.html" />
+  <meta property="og:site_name" content="Webriva" />
+
+  <link rel="canonical" href="https://webriva.com/contact.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23ff6b6b'/><stop offset='100%25' stop-color='%23f59e0b'/></linearGradient></defs><rect width='32' height='32' rx='8' fill='url(%23g)'/><text x='50%25' y='58%25' font-family='Arial,sans-serif' font-size='18' font-weight='800' fill='white' text-anchor='middle' dominant-baseline='middle'>W</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="brand" aria-label="Webriva — Home">
+        <span class="brand__mark" aria-hidden="true">W</span>
+        <span>Webriva</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a class="nav__link" href="index.html">Home</a>
+        <a class="nav__link" href="about.html">About</a>
+        <a class="nav__link" href="services.html">Services</a>
+        <a class="nav__link" href="portfolio.html">Portfolio</a>
+        <a class="nav__link" href="contact.html">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="contact.html" class="btn btn--accent">Start a Project</a>
+        <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="nav__toggle-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a class="nav__link" href="index.html">Home</a>
+      <a class="nav__link" href="about.html">About</a>
+      <a class="nav__link" href="services.html">Services</a>
+      <a class="nav__link" href="portfolio.html">Portfolio</a>
+      <a class="nav__link" href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn--accent btn--block">Start a Project</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-header">
+      <div class="container page-header__inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Contact</span>
+        </nav>
+        <h1>Let's build something your customers remember.</h1>
+        <p>Tell us about your business and what you need. We'll get back to you with clear next steps — no pressure, no jargon.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Form -->
+          <div class="contact-form-wrap" data-animate>
+            <h2 style="margin-bottom:var(--space-1)">Project enquiry</h2>
+            <p class="text-muted" style="margin-bottom:var(--space-3);font-size:var(--fs-sm)">Fill in the form below and we'll reply by email or WhatsApp. Fields marked with <span style="color:var(--color-accent)">*</span> are required.</p>
+
+            <!-- Alert box (success/error) -->
+            <div class="form-alert" role="alert" aria-live="polite">
+              <span class="form-alert__msg"></span>
+            </div>
+
+            <!--
+              Frontend-ready form.
+              To connect a backend, see js/script.js — the submit handler
+              contains a clearly marked section for Formspree, EmailJS,
+              Firebase, Supabase, or any other provider.
+            -->
+            <form id="contact-form" novalidate action="#" method="POST">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="fullName">Full Name <span class="req">*</span></label>
+                  <input type="text" id="fullName" name="fullName" autocomplete="name" required />
+                  <span class="field__error">This field is required.</span>
+                </div>
+                <div class="field">
+                  <label for="businessName">Business Name</label>
+                  <input type="text" id="businessName" name="businessName" autocomplete="organization" />
+                  <span class="field__error">This field is required.</span>
+                </div>
+                <div class="field">
+                  <label for="email">Email <span class="req">*</span></label>
+                  <input type="email" id="email" name="email" autocomplete="email" required />
+                  <span class="field__error">Please enter a valid email address.</span>
+                </div>
+                <div class="field">
+                  <label for="phone">Phone / WhatsApp</label>
+                  <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+962 ..." />
+                  <span class="field__error">Please enter a valid phone number.</span>
+                </div>
+                <div class="field">
+                  <label for="businessType">Type of Business <span class="req">*</span></label>
+                  <select id="businessType" name="businessType" required>
+                    <option value="">Select one...</option>
+                    <option value="cafe">Café</option>
+                    <option value="restaurant">Restaurant</option>
+                    <option value="clothing">Clothing / Fashion</option>
+                    <option value="salon">Salon / Beauty</option>
+                    <option value="local">Local Business</option>
+                    <option value="startup">Startup / Entrepreneur</option>
+                    <option value="personal">Personal Brand</option>
+                    <option value="other">Other</option>
+                  </select>
+                  <span class="field__error">This field is required.</span>
+                </div>
+                <div class="field">
+                  <label for="need">What do you need? <span class="req">*</span></label>
+                  <select id="need" name="need" required>
+                    <option value="">Select one...</option>
+                    <option value="new-website">A new website</option>
+                    <option value="redesign">Redesign my existing website</option>
+                    <option value="landing-page">A landing page</option>
+                    <option value="business-website">A full business website</option>
+                    <option value="responsive">Make my site mobile-friendly</option>
+                    <option value="performance">Performance optimization</option>
+                    <option value="other">Something else</option>
+                  </select>
+                  <span class="field__error">This field is required.</span>
+                </div>
+                <div class="field field--full">
+                  <label for="budget">Budget (JOD)</label>
+                  <select id="budget" name="budget">
+                    <option value="">Prefer not to say / not sure yet</option>
+                    <option value="under-200">Under 200 JOD</option>
+                    <option value="200-400">200 – 400 JOD</option>
+                    <option value="400-800">400 – 800 JOD</option>
+                    <option value="800-plus">800+ JOD</option>
+                  </select>
+                  <span class="field__error"></span>
+                </div>
+                <div class="field field--full">
+                  <label for="message">Message <span class="req">*</span></label>
+                  <textarea id="message" name="message" required placeholder="Tell us a bit about your business and what you're hoping to achieve..."></textarea>
+                  <span class="field__error">This field is required.</span>
+                </div>
+                <div class="field field--full">
+                  <button type="submit" class="btn btn--primary btn--lg btn--block">
+                    Send Message
+                    <span class="arrow" aria-hidden="true">&rarr;</span>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- Contact info -->
+          <aside class="contact-info" data-animate data-animate-delay="1">
+            <h2 style="margin-bottom:var(--space-2)">Other ways to reach us</h2>
+
+            <div class="contact-info__item">
+              <div class="contact-info__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <h4>Email</h4>
+                <p><a href="mailto:talasolivewebco@gmail.com">talasolivewebco@gmail.com</a></p>
+              </div>
+            </div>
+
+            <div class="contact-info__item">
+              <div class="contact-info__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </div>
+              <div>
+                <h4>WhatsApp</h4>
+                <p><a href="https://wa.me/962000000000" target="_blank" rel="noopener noreferrer">Chat with us</a></p>
+              </div>
+            </div>
+
+            <div class="contact-info__item">
+              <div class="contact-info__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </div>
+              <div>
+                <h4>Instagram</h4>
+                <p><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">@webriva</a></p>
+              </div>
+            </div>
+
+            <div class="contact-info__item">
+              <div class="contact-info__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h4>Location</h4>
+                <p>Amman, Jordan</p>
+              </div>
+            </div>
+
+            <!-- Map placeholder -->
+            <div class="map-placeholder" aria-label="Map placeholder showing Webriva location in Amman, Jordan">
+              <div class="map-placeholder__inner">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <h4>Amman, Jordan</h4>
+                <p>Map will be embedded here</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-section__inner" data-animate>
+          <h2>Prefer to talk first?</h2>
+          <p>Send a WhatsApp message and we'll have a quick, no-pressure chat about your project.</p>
+          <a href="https://wa.me/962000000000" target="_blank" rel="noopener noreferrer" class="btn btn--accent btn--lg">
+            Message on WhatsApp
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="index.html" class="brand" aria-label="Webriva — Home">
+            <span class="brand__mark" aria-hidden="true">W</span>
+            <span>Webriva</span>
+          </a>
+          <p>Webriva is a web design and development agency based in Jordan, building modern, mobile-first websites for small businesses and local brands.</p>
+          <div class="footer__social" aria-label="Social media">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Webriva on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://wa.me/962000000000" target="_blank" rel="noopener noreferrer" aria-label="Webriva on WhatsApp">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+            <a href="mailto:talasolivewebco@gmail.com" aria-label="Email Webriva">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Website Design</a></li>
+            <li><a href="services.html">Website Development</a></li>
+            <li><a href="services.html">Responsive Design</a></li>
+            <li><a href="services.html">Website Redesign</a></li>
+            <li><a href="services.html">Landing Pages</a></li>
+          </ul>
+        </div>
+        <div class="footer__col footer__contact">
+          <h4>Contact</h4>
+          <ul>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Amman, Jordan</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:talasolivewebco@gmail.com">talasolivewebco@gmail.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <a href="https://wa.me/962000000000" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="year">2026</span> Webriva. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <script src="js/script.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

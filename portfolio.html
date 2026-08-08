@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Concept Projects & Web Design Demos | Webriva</title>
+  <meta name="description" content="Explore Webriva's portfolio of concept projects and design demos — websites for cafés, restaurants, clothing stores, salons, local businesses, and personal brands." />
+  <meta name="author" content="Webriva" />
+  <meta name="theme-color" content="#fbfaff" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Portfolio — Webriva Concept Projects & Demos" />
+  <meta property="og:description" content="Concept projects and web design demos for cafés, restaurants, clothing, beauty, local businesses, and personal brands." />
+  <meta property="og:url" content="https://webriva.com/portfolio.html" />
+  <meta property="og:site_name" content="Webriva" />
+
+  <link rel="canonical" href="https://webriva.com/portfolio.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23ff6b6b'/><stop offset='100%25' stop-color='%23f59e0b'/></linearGradient></defs><rect width='32' height='32' rx='8' fill='url(%23g)'/><text x='50%25' y='58%25' font-family='Arial,sans-serif' font-size='18' font-weight='800' fill='white' text-anchor='middle' dominant-baseline='middle'>W</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="brand" aria-label="Webriva — Home">
+        <span class="brand__mark" aria-hidden="true">W</span>
+        <span>Webriva</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a class="nav__link" href="index.html">Home</a>
+        <a class="nav__link" href="about.html">About</a>
+        <a class="nav__link" href="services.html">Services</a>
+        <a class="nav__link" href="portfolio.html">Portfolio</a>
+        <a class="nav__link" href="contact.html">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="contact.html" class="btn btn--accent">Start a Project</a>
+        <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="nav__toggle-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a class="nav__link" href="index.html">Home</a>
+      <a class="nav__link" href="about.html">About</a>
+      <a class="nav__link" href="services.html">Services</a>
+      <a class="nav__link" href="portfolio.html">Portfolio</a>
+      <a class="nav__link" href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn--accent btn--block">Start a Project</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-header">
+      <div class="container page-header__inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Portfolio</span>
+        </nav>
+        <h1>Our Portfolio</h1>
+        <p>A selection of concept projects and design demos that show the kind of websites we build. Every project below is a concept created by Webriva to demonstrate our work.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Filters -->
+        <div class="portfolio-filters" role="tablist" aria-label="Filter projects by category" data-animate>
+          <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="business" role="tab" aria-selected="false">Business</button>
+          <button class="filter-btn" data-filter="restaurant" role="tab" aria-selected="false">Restaurant</button>
+          <button class="filter-btn" data-filter="ecommerce" role="tab" aria-selected="false">E-commerce</button>
+          <button class="filter-btn" data-filter="personal" role="tab" aria-selected="false">Personal Brand</button>
+        </div>
+
+        <!-- Grid -->
+        <div class="portfolio-grid">
+          <!-- 1. Café -->
+          <article class="project-card" data-category="business restaurant" data-animate data-animate-delay="1">
+            <div class="project-card__media">
+              <img src="https://images.pexels.com/photos/6612572/pexels-photo-6612572.jpeg?auto=compress&cs=tinysrgb&w=800&h=550&fit=crop" alt="Cozy coffee shop interior with a modern espresso machine" loading="lazy" width="800" height="550" />
+              <span class="project-card__badge">Concept Project</span>
+              <span class="project-card__cat">Café</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Brew &amp; Co.</h3>
+              <p class="project-card__desc">A warm, inviting website for a local coffee shop — featuring a menu, the brand story, opening hours, and location.</p>
+              <div class="project-card__tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="contact.html" class="project-card__cta">View project <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <!-- 2. Clothing -->
+          <article class="project-card" data-category="ecommerce business" data-animate data-animate-delay="2">
+            <div class="project-card__media">
+              <img src="https://images.pexels.com/photos/8386651/pexels-photo-8386651.jpeg?auto=compress&cs=tinysrgb&w=800&h=550&fit=crop" alt="Bright boutique with pastel garments and a green plant centerpiece" loading="lazy" width="800" height="550" />
+              <span class="project-card__badge">Webriva Demo</span>
+              <span class="project-card__cat">Clothing</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Figue Boutique</h3>
+              <p class="project-card__desc">An elegant online showcase for a fashion brand — seasonal lookbooks, collections, and an Instagram-connected feed.</p>
+              <div class="project-card__tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="contact.html" class="project-card__cta">View project <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <!-- 3. Beauty -->
+          <article class="project-card" data-category="business personal" data-animate data-animate-delay="3">
+            <div class="project-card__media">
+              <img src="https://images.pexels.com/photos/3993320/pexels-photo-3993320.jpeg?auto=compress&cs=tinysrgb&w=800&h=550&fit=crop" alt="Hair stylist applying color to a client in a modern salon" loading="lazy" width="800" height="550" />
+              <span class="project-card__badge">Concept Project</span>
+              <span class="project-card__cat">Beauty</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Lumière Salon</h3>
+              <p class="project-card__desc">A sleek, booking-ready website for a beauty salon — services menu, stylist gallery, and a contact form.</p>
+              <div class="project-card__tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="contact.html" class="project-card__cta">View project <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <!-- 4. Restaurant -->
+          <article class="project-card" data-category="restaurant business" data-animate data-animate-delay="1">
+            <div class="project-card__media">
+              <img src="https://images.pexels.com/photos/24433378/pexels-photo-24433378.jpeg?auto=compress&cs=tinysrgb&w=800&h=550&fit=crop" alt="Elegantly set dinner table with wineglasses in a refined restaurant" loading="lazy" width="800" height="550" />
+              <span class="project-card__badge">Concept Project</span>
+              <span class="project-card__cat">Restaurant</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Maison 12</h3>
+              <p class="project-card__desc">A refined website for a fine-dining restaurant — menu, reservations, chef story, and a gallery of the space.</p>
+              <div class="project-card__tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="contact.html" class="project-card__cta">View project <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <!-- 5. Local Business / Leather -->
+          <article class="project-card" data-category="business ecommerce" data-animate data-animate-delay="2">
+            <div class="project-card__media">
+              <img src="https://images.pexels.com/photos/4452619/pexels-photo-4452619.jpeg?auto=compress&cs=tinysrgb&w=800&h=550&fit=crop" alt="Craftsman working on leather in a well-lit workshop" loading="lazy" width="800" height="550" />
+              <span class="project-card__badge">Webriva Demo</span>
+              <span class="project-card__cat">Local Business</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Tanner &amp; Sons</h3>
+              <p class="project-card__desc">A craft-focused website for a leather workshop — process story, product showcase, and custom order enquiries.</p>
+              <div class="project-card__tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="contact.html" class="project-card__cta">View project <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <!-- 6. Personal Brand / Photographer -->
+          <article class="project-card" data-category="personal" data-animate data-animate-delay="3">
+            <div class="project-card__media">
+              <img src="https://images.pexels.com/photos/16135656/pexels-photo-16135656.jpeg?auto=compress&cs=tinysrgb&w=800&h=550&fit=crop" alt="Professional photographer aiming her camera in a studio" loading="lazy" width="800" height="550" />
+              <span class="project-card__badge">Concept Project</span>
+              <span class="project-card__cat">Personal Brand</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Lara Othman</h3>
+              <p class="project-card__desc">A minimal portfolio site for a photographer — large image galleries, service packages, and a booking enquiry.</p>
+              <div class="project-card__tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="contact.html" class="project-card__cta">View project <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <!-- 7. Bakery -->
+          <article class="project-card" data-category="business restaurant" data-animate data-animate-delay="1">
+            <div class="project-card__media">
+              <img src="https://images.pexels.com/photos/7405059/pexels-photo-7405059.jpeg?auto=compress&cs=tinysrgb&w=800&h=550&fit=crop" alt="Freshly baked pastries and breads in a bakery display case" loading="lazy" width="800" height="550" />
+              <span class="project-card__badge">Webriva Demo</span>
+              <span class="project-card__cat">Local Business</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Daily Crumb</h3>
+              <p class="project-card__desc">A friendly website for a neighborhood bakery — fresh-daily menu, location, and a pre-order form.</p>
+              <div class="project-card__tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="contact.html" class="project-card__cta">View project <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <!-- 8. Fitness / Yoga -->
+          <article class="project-card" data-category="business personal" data-animate data-animate-delay="2">
+            <div class="project-card__media">
+              <img src="https://images.pexels.com/photos/8436684/pexels-photo-8436684.jpeg?auto=compress&cs=tinysrgb&w=800&h=550&fit=crop" alt="Group of women participating in a yoga class indoors" loading="lazy" width="800" height="550" />
+              <span class="project-card__badge">Concept Project</span>
+              <span class="project-card__cat">Personal Brand</span>
+            </div>
+            <div class="project-card__body">
+              <h3>Flow Studio</h3>
+              <p class="project-card__desc">A calm, modern site for a yoga and wellness studio — class schedule, instructor bios, and membership info.</p>
+              <div class="project-card__tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="contact.html" class="project-card__cta">View project <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-section__inner" data-animate>
+          <h2>Like what you see? Let's make yours.</h2>
+          <p>Every project above is a concept. The next real one could be yours.</p>
+          <a href="contact.html" class="btn btn--accent btn--lg">
+            Start a Project
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a href="services.html" class="btn btn--ghost-light btn--lg">View Services</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="index.html" class="brand" aria-label="Webriva — Home">
+            <span class="brand__mark" aria-hidden="true">W</span>
+            <span>Webriva</span>
+          </a>
+          <p>Webriva is a web design and development agency based in Jordan, building modern, mobile-first websites for small businesses and local brands.</p>
+          <div class="footer__social" aria-label="Social media">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Webriva on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://wa.me/962000000000" target="_blank" rel="noopener noreferrer" aria-label="Webriva on WhatsApp">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+            <a href="mailto:talasolivewebco@gmail.com" aria-label="Email Webriva">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Website Design</a></li>
+            <li><a href="services.html">Website Development</a></li>
+            <li><a href="services.html">Responsive Design</a></li>
+            <li><a href="services.html">Website Redesign</a></li>
+            <li><a href="services.html">Landing Pages</a></li>
+          </ul>
+        </div>
+        <div class="footer__col footer__contact">
+          <h4>Contact</h4>
+          <ul>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Amman, Jordan</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:talasolivewebco@gmail.com">talasolivewebco@gmail.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <a href="https://wa.me/962000000000" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="year">2026</span> Webriva. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <script src="js/script.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
